@@ -1,0 +1,10 @@
+server:
+  port: ${SERVER_PORT:8084}
+  address: 0.0.0.0
+  forward-headers-strategy: framework
+
+spring:
+  application:
+    name: ms-pedidos360-kafka-admin
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
